@@ -1,0 +1,4 @@
+nonebot2[fastapi,httpx]
+nonebot-adapter-gewechat
+emoji
+sqlite3

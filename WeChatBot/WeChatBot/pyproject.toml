@@ -1,0 +1,23 @@
+[project]
+name = "WeChatBot"
+version = "0.1.0"
+description = "WeChatBot"
+readme = "README.md"
+requires-python = ">=3.9, <4.0"
+dependencies = [
+    "nonebot2[fastapi]>=2.4.4",
+    "nonebot-adapter-satori>=0.13.8"
+]
+
+[tool.nonebot]
+plugin_dirs = []
+builtin_plugins = ["echo", "single_session"]
+
+[tool.nonebot.adapters]
+nonebot-adapter-satori = [
+    { name = "Satori", module_name = "nonebot.adapters.satori" }
+]
+"@local" = []
+
+[tool.nonebot.plugins]
+"@local" = []
